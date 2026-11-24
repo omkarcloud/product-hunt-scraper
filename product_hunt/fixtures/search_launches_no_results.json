@@ -1,0 +1,1 @@
+{"data":{"postSearch":{"edges":[],"pageInfo":{"page":1,"hasPreviousPage":false,"hasNextPage":false,"__typename":"SearchPageInfo"},"pagesCount":0,"aggregations":{"topics":[],"__typename":"PostSearchAggregation"},"__typename":"PostSearchConnection"}}}

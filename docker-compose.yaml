@@ -1,0 +1,10 @@
+services:
+  product-hunt-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Runs on your own connection. On a cloud server, add a residential proxy:
+      # - PRODUCT_HUNT_PROXY=http://user:pass@host:port
